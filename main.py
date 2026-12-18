@@ -14,7 +14,7 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as fh:
-        fh.write(LINE + "\n")
+        fh.write(LINE)
     os.chmod(path, 0o644)
 
 
